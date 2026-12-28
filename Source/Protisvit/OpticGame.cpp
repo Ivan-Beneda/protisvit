@@ -11,6 +11,9 @@
 #include "UnrealClient.h"
 #include "InputKeyEventArgs.h"
 #include "ShaderPipelineCache.h"
+#if WITH_EDITOR
+#include "ProfilingDebugging/CsvProfiler.h"
+#endif
 
 AOpticGameMode::AOpticGameMode()
 {
@@ -94,6 +97,11 @@ void FProtisvit::Start(AOpticController* player,APhotographer* actor)
             if (Rehearsing()) Proof=-1;
         }
     }
+#if WITH_EDITOR
+    MeasureRoute=Rehearsing() && Test.Script==TEXT("Quick") &&
+        FParse::Param(FCommandLine::Get(),TEXT("V6Measure"));
+    WriteProofImages=!MeasureRoute || FParse::Param(FCommandLine::Get(),TEXT("V6WriteImages"));
+#endif
     if (Proof<0) OpenJournal();
     if (Quiet)
     {
@@ -130,6 +138,10 @@ void FProtisvit::Stop()
 void FProtisvit::Capture(const FString& label)
 {
     if (!Quiet) return;
+#if WITH_EDITOR
+    if (MeasureRoute) RequestedAt=Frame;
+    if (!WriteProofImages) return;
+#endif
     FString folder=FPaths::ConvertRelativePathToFull(FPaths::ProjectSavedDir()/TEXT("Proof"));
     IFileManager::Get().MakeDirectory(*folder,true);
     FString file=folder/(label+TEXT(".png"));
@@ -152,6 +164,17 @@ void FProtisvit::Tick(float elapsed)
         PeakPipelines=FMath::Max(PendingPipelines,PeakPipelines);
     }
     if (Rehearsing()) Trial(dt);
+#if WITH_EDITOR
+    if (MeasureRoute)
+    {
+        // These are alignment labels only. Time comes from the engine's frame clock.
+        CSV_CUSTOM_STAT_GLOBAL(V6Step,Frame,ECsvCustomStatOp::Set);
+        CSV_CUSTOM_STAT_GLOBAL(V6Room,Play.site.index+1,ECsvCustomStatOp::Set);
+        CSV_CUSTOM_STAT_GLOBAL(V6Live,Page==EFilmPage::Live ? 1 : 0,ECsvCustomStatOp::Set);
+        CSV_CUSTOM_STAT_GLOBAL(V6Marker,RequestedAt==Frame ? 1 : 0,ECsvCustomStatOp::Set);
+        CSV_CUSTOM_STAT_GLOBAL(V6Pictures,WriteProofImages ? 1 : 0,ECsvCustomStatOp::Set);
+    }
+#endif
     const bool playing=Page==EFilmPage::Live;
     Navigate();
     if (playing && Page==EFilmPage::Live && Proof<0) Operate(dt);

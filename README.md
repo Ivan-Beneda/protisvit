@@ -36,6 +36,10 @@ Hra ukladá vstup do každej sály, získané snímky, nastavenia a osobné čas
 |---|---|
 | ![Zrkadlá pred ciferníkom na mokrom nádvorí](Docs/Images/rain.webp) | ![Stroj medzi osvetlenými grafickými listami](Docs/Images/archive.webp) |
 
+## Čo spôsobovalo špičky v átriu?
+
+Pri meraní výkonu menilo výsledok samotné vytváranie snímok obrazovky. [Šesť meraní v editore](Docs/FrameTime.md) porovnáva tie isté kroky so snímaním a bez neho. Vstupy aj overovací skript sú v repozitári.
+
 ## V dielni
 
 - [Glasshouse](Source/Protisvit/Glasshouse) obsahuje pravidlá v C++20. Výpočet skutočnej dráhy lúča je oddelený od vykreslenia obrazu v skle. Zníženie kvality odrazu preto nemení riešenie.
@@ -52,5 +56,7 @@ Snímky pochádzajú z automatizovaného hrania zostavenej verzie pre Windows. G
 Extract the complete Windows ZIP, read the [engine terms](Notices/Players.txt) and run `Protisvit.exe`. Press **L** on the main menu for English. The first launch can take several minutes to prepare graphics. This offline game contains bright flashes and camera motion. Choose **Restoration** for a gentler visit. Larger text, reduced movement, audio captions, toggle focus and higher contrast are available.
 
 In the atrium, stop on the brass mark. Focus on the mirror with **right click** or **V**. Turn it with **Q / E** until the beam reaches the receiver. Fire with **left click** or **X**. Use **Tab** for a floor plan. Hold focus on a brass negative holder without firing. One complete set in a single visit changes the ending. Completing either route unlocks **Inversion**. Room entrances, photographs, settings and best times are stored locally.
+
+[How an automated screenshot changed frame time](Docs/FrameTime.md) compares six offscreen editor runs, with the underlying measurements and scripts.
 
 [Player guide](Docs/Play.txt) · [Build guide](Docs/Build.md) · [Release tests and limits](Docs/Verification.md) · [Credits and AI assistance](Notices/Credits.txt)

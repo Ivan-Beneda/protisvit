@@ -56,6 +56,11 @@ struct FProtisvit
     int Frame=0,Proof=-1;
     uint32 PendingPipelines=0,PeakPipelines=0;
     bool Quiet=false;
+#if WITH_EDITOR
+    // Isolate automated screenshot overhead in an explicit offscreen measurement.
+    bool MeasureRoute=false,WriteProofImages=true;
+    int RequestedAt=-1;
+#endif
     int Selected=0,Tab=0,Negative=0,Hint=-1,Caption=-1,Arrow=0;
     EFilmPage Back=EFilmPage::Title;
     TArray<FHotArea> Hot;
