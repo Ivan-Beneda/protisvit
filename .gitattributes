@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.uasset binary
+*.umap binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.wav binary
+*.ico binary
+*.bmp binary
+*.zip binary
+Notices/OFL-*.txt -text
+Notices/*.csv -text

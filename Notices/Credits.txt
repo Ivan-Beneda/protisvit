@@ -1,0 +1,64 @@
+PROTISVIT   /   1.0.0   /   2026
+
+Galéria Slnovrat, jej zamestnanci, výtvarné diela a príbeh sú vymyslené.
+Pri návrhu hry, písaní textu a kódu, modelovaní pomocou skriptov pre
+Blender, tvorbe grafiky, syntéze ruchov a testovaní pomáhal OpenAI Codex.
+Hra vytvára zvuky priamo pri hraní. Neobsahuje hudobnú nahrávku.
+
+The Solstice Gallery, its staff, artworks and story are fictional.
+OpenAI Codex assisted with design, writing, programming, scripted Blender
+modelling, graphic design, synthesis of sound effects and testing.
+The game generates its own sound effects at runtime. There is no music track.
+
+
+POVRCHY A OBLOHA   /   MATERIALS AND SKIES
+
+CC0 materials and pure skies by Poly Haven
+https://polyhaven.com
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Materials.csv contains the original asset pages, author names, resolutions,
+map types and SHA-256 digests of the source files used in the workshop.
+
+Marble 01              Rob Tuytel
+Precast Concrete Wall  Dimitrios Savva
+Concrete Wall 007      Dario Barresi, Rico Cilliers, Charlotte Baglioni
+Terrazzo Tiles         Amal Kumar
+Oak Veneer 01          Jenelle van Heerden
+Granite Tile 02        Charlotte Baglioni
+Herringbone Parquet    Jenelle van Heerden, Sergej Majboroda
+Bark Platanus          Dimitrios Savva
+Metal Plate            Rob Tuytel
+Asphalt 02             Rob Tuytel
+Farm Soil              Amal Kumar
+Painted Plaster Wall   Amal Kumar
+Belfast Sunset Pure Sky      Greg Zaal, Dimitrios Savva, Jarod Guest
+Kloofendal Overcast Pure Sky Greg Zaal
+
+
+PÍSMA   /   TYPE
+
+Atkinson Hyperlegible Regular, Barlow Condensed SemiBold and IBM Plex Mono
+Medium were rasterised for the viewfinder, printed graphics and Windows
+launch artwork. Typefaces.csv records their sources and SHA-256 digests.
+Each OFL file in this directory retains the respective copyright and
+SIL Open Font License 1.1 terms. No raw font files are required at runtime.
+
+
+TECHNOLÓGIE   /   TECHNOLOGY
+
+Protisvit uses Unreal® Engine. Unreal® is a trademark or registered trademark
+of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+https://www.unrealengine.com/eula/unreal
+
+Portions of this software are copyright © 1996–2025 The FreeType Project
+(https://freetype.org). All rights reserved.
+Additional runtime notices accompany the Windows build in Notices/Runtime.
+The packaged engine also includes Roboto, Droid Sans and Noto font assets.
+
+The game content uses original modelling and graphics scripts in Art/.
+No Blender application, engine source, paid asset pack or third-party game
+asset is bundled with the Windows build.

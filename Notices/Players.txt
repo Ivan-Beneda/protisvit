@@ -1,0 +1,37 @@
+PROTISVIT   /   WINDOWS   /   1.0.0
+
+PODMIENKY POUŽITIA TECHNOLÓGIE UNREAL ENGINE
+
+Pred spustením si prečítaj tieto podmienky. Ak s nimi nesúhlasíš,
+hru nespúšťaj.
+
+Technológiu Unreal Engine môžeš používať, rozmnožovať, zobrazovať
+a verejne predvádzať len v skompilovanej podobe, ktorá je neoddeliteľnou
+súčasťou tejto hry, a iba v rozsahu potrebnom na povolené použitie hry.
+Táto dohoda neposkytuje osobitnú licenciu na samostatné použitie enginu.
+
+V najväčšom rozsahu, ktorý dovoľujú platné právne predpisy, sú výslovne
+vylúčené všetky vyhlásenia, záruky, podmienky a zodpovednosť súvisiace
+s technológiou Unreal Engine vrátane zodpovednosti spoločnosti Epic
+Games, Inc. a jej poskytovateľov licencií. Zákonné práva, ktoré nemožno
+obmedziť, zostávajú zachované. Pre súčasti tretích strán platia ich
+vlastné licencie.
+
+
+UNREAL ENGINE END USER TERMS
+
+Read these terms before launching. If you do not accept them, do not
+run the game.
+
+You may use, reproduce, display and publicly perform the Unreal Engine
+technology solely as incorporated into the game in object code as an
+inseparable part of it and only to the extent necessary for permitted
+uses of the game. These terms grant no right to use the engine separately.
+
+To the fullest extent allowed by applicable law, all representations,
+warranties, conditions and liabilities relating to the licensed Unreal Engine
+technology are expressly disclaimed, including those of Epic Games, Inc.
+and its licensors. Mandatory rights that cannot be excluded remain intact.
+Third-party components retain their applicable licenses.
+
+https://www.unrealengine.com/eula/unreal

@@ -1,0 +1,93 @@
+PROTISVIT   /   1.0.0
+Nočná služba v galérii       Night shift at the gallery
+Windows x64                  Slovenčina / English
+
+
+AKO ZAČAŤ
+
+Rozbaľ celý ZIP. Prečítaj si Notices/Players.txt a spusti Protisvit.exe.
+Priečinky Engine a Protisvit musia zostať vedľa spúšťača. Ak vo Windows
+chýbajú knižnice Visual C++, použi balík x64 priamo od Microsoftu.
+https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+
+Hra je pre jedného hráča, funguje bez účtu a bez internetu. Odporúča sa
+samostatná grafická karta s DirectX 12. Pri prvom spustení môže ovládač
+pripravovať grafiku aj niekoľko minút. Číslo vpravo dole označuje počet
+zostávajúcich úloh. Medzitým si môžeš prezrieť ovládanie a nastavenia.
+Pre plynulý začiatok počkaj, kým počítadlo zmizne. Ak máš problém
+s rozhraním DirectX 12, môžeš vyskúšať parameter -dx11.
+
+V hlavnom menu stlač L na zmenu jazyka. Položku vyberieš myšou, šípkami
+alebo klávesmi W a S. Potvrď ju klávesom Enter, vráť sa cez Esc.
+V nastaveniach prepínaš karty cez Tab, hodnoty meníš šípkami do strán.
+Pre pokojnejší prvý pokus zvoľ náročnosť Reštaurovanie. Hra obsahuje
+záblesky a pohyb kamery. V nastaveniach môžeš obmedziť pohyb, zväčšiť
+písmo a zvýšiť kontrast.
+
+V átriu vstúp do mosadzného kruhu. Zastav sa, podrž pravé tlačidlo myši
+a namier na stred zrkadla. Klávesmi Q a E natoč odraz na prijímač.
+Keď sa zobrazí pokyn, ľavým tlačidlom pošli do zrkadla záblesk.
+Potom zasiahni svetlé stredy strojov. Pred odchodom zo sály hľadaj
+rám s negatívom. Namiesto streľby na ňom podrž zaostrenie asi sekundu.
+Všetkých šesť snímok v jednom prechode zmení koniec príbehu.
+
+W A S D     Pohyb                      Myš alebo šípky     Pohľad
+Shift       Šprint                     Medzerník           Výskok
+Ctrl        Úhyb                       R                   Ochladenie
+Ľavé tlačidlo alebo X     Záblesk      Pravé alebo V       Zaostrenie
+Q / E alebo koliesko      Zrkadlo      C                   Voľba v reťazi
+F           Prejsť dverami             Tab                 Plán sály
+Esc         Prestávka                  F1                  Ovládanie
+
+Šesť článkov projektora sa obnovuje pri prestávkach medzi výstrelmi.
+Vidíš ich pod teplomerom. Pri prehriatí projektor krátko nereaguje.
+Zdravie ukazuje ľavá stupnica. Prekážky ťa chránia pred strelami,
+nárazovú vlnu preskoč. Zásahom môžeš zničiť aj letiaci projektil.
+
+Hra si pamätá vstup do poslednej sály, získané snímky, časy a nastavenia.
+Po návrate zopakuješ súboj v danej sále. Uložené pozície nájdeš tu.
+%LOCALAPPDATA%\Protisvit\Saved\Darkroom
+
+
+QUICK START
+
+Extract the complete ZIP. Read Notices/Players.txt and launch Protisvit.exe.
+Keep the Engine and Protisvit folders next to the launcher. If Windows lacks
+the Visual C++ runtime, use the x64 redistributable from Microsoft.
+https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+
+Single player, offline, no account. A dedicated DirectX 12 GPU is recommended.
+Preparing shaders may take several minutes on first launch. The number in
+the lower right shows outstanding jobs. Browse the controls and settings
+while you wait. For smoother play, wait until the counter disappears.
+If DirectX 12 fails on your system, try the -dx11 command-line option.
+
+Press L on the main menu to switch language. Select an item with the mouse,
+arrow keys or W and S. Enter accepts and Esc returns. In Settings, press Tab
+to change section and use left and right to adjust values. Choose Restoration
+for a gentler first visit. The game contains bright flashes and camera motion.
+Settings include reduced motion, larger text and stronger contrast.
+
+Enter the brass circle in the atrium and stop. Hold the right mouse button,
+aim at the centre of the mirror and turn it with Q and E until the reflection
+hits the receiver. When prompted, use the left button to fire into the mirror.
+Hit the bright cores of the machines that wake up. Find the brass negative
+holder before you leave. Hold focus for about one second without firing.
+Recover all six negatives in a single visit to change the ending.
+
+W A S D     Move                       Mouse or arrows      Look
+Shift       Sprint                     Space                Jump
+Ctrl        Dodge                      R                    Vent chamber
+Left button or X         Pulse         Right button or V    Focus
+Q / E or wheel           Rotate        C                    Switch mirror
+F           Use passage                Tab                  Floor plan
+Esc         Pause                      F1                   Controls
+
+The six cells below the temperature gauge recharge between bursts.
+Overheating briefly locks the projector. The left scale indicates health.
+Take cover from shots and jump over shock waves. A pulse can also destroy
+an incoming projectile.
+
+Room entrances, recovered frames, best times and settings are saved locally.
+Resuming restarts the encounter in the current room. Save location
+%LOCALAPPDATA%\Protisvit\Saved\Darkroom

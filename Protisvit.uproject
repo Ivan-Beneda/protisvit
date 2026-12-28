@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "A first-person optical adventure inside a modern art museum.",
+  "Modules": [
+    { "Name": "Protisvit", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "ProtisvitWorkshop", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "EnhancedInput", "Enabled": true },
+    { "Name": "AndroidFileServer", "Enabled": false },
+    { "Name": "NNEDenoiser", "Enabled": false },
+    { "Name": "NNERuntimeORT", "Enabled": false },
+    { "Name": "GameplayInsights", "Enabled": false },
+    { "Name": "TcpMessaging", "Enabled": false },
+    { "Name": "UdpMessaging", "Enabled": false },
+    { "Name": "WebMMoviePlayer", "Enabled": false },
+    { "Name": "WebMMedia", "Enabled": false },
+    { "Name": "OnlineSubsystemSteam", "Enabled": false },
+    { "Name": "ModelContextProtocol", "Enabled": false }
+  ],
+  "TargetPlatforms": [ "Windows" ]
+}
